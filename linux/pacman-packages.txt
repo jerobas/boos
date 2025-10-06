@@ -1,0 +1,8 @@
+base-devel
+git
+curl
+wget
+unzip
+nano
+man
+sudo
